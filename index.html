@@ -1,0 +1,37 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>N-Queen Visualizer</title>
+    <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+
+    <header>
+        <h1>N-Queen Backtracking Visualizer</h1>
+    </header>
+
+    <main class="container">
+
+        <section class="left-panel">
+        <label>Board Size (N):</label>
+        <input type="number" id="boardSize" value="8" min="4" max="14">
+        <button id="createBoardBtn">Create Board</button>
+        </section>
+
+        <section class="board-container">
+        <div id="board"></div>
+        </section>
+
+        <section class="right-panel">
+        <h3>Algorithm Info</h3>
+        <p>Steps: <span id="steps">0</span></p>
+        <p>Backtracks: <span id="backtracks">0</span></p>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+    </body>
+    </html>
